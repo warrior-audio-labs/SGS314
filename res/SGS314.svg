@@ -9,4 +9,5 @@
 <text x="135" y="218" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Tone</text>
 <text x="195" y="286" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Wet</text>
 <text x="75" y="286" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Main</text>
+<text x="135" y="328" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Bypass</text>
 </svg>
